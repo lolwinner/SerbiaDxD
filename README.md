@@ -273,7 +273,7 @@ I slobodo se pridružite prevođenju knjiga, javite se glavnom administratoru pr
 <BR>
 <BR>
 ==Osoblje projekta==
-===Volume ???? <a href="main page.html">
+===Volume ???? <a href="main page.html">Citaj ovde???</a>
 <BR>
 *Administrator projekta: [[user:Lolwinner]]<BR>
 *Nadzornik projekta: [[user:Serbian Nezuko]]<BR>
