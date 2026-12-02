@@ -273,8 +273,8 @@ I slobodo se pridružite prevođenju knjiga, javite se glavnom administratoru pr
 <BR>
 <BR>
 ==Osoblje projekta==
-===Volume ???? <a href="SerbiaDxD
-/chess xxx/main page.html">Citaj ovde???</a>
+===Volume ???? <a href="
+chess xxx/main page.html">Citaj ovde???</a>
 <BR>
 *Administrator projekta: [[user:Lolwinner]]<BR>
 *Nadzornik projekta: [[user:Serbian Nezuko]]<BR>
