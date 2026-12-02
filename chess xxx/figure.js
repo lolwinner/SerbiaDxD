@@ -1,0 +1,7 @@
+const king= " <div class='piece' id='king'><img src='king2.jpg'> </div> "
+const queen ="  <div class='piece' id='qeen'><img src= '61loqGoUIXL.jpg'></div>"
+const rook = " <div class='piece' id='rook'><img src= 'images.jfif'></div>"
+const bishop = " <div class='piece' id='bishop'><img src= 'images (1).jfif'></div>"
+const knight = " <div class='piece' id='knight'><img src= 'medieval-knight2.jpg'></div>"
+const pawn = " <div class='piece' id='pawn'><img src= 'samurai.png'></div>"
+const blank1= "<img src='photo-1604147706283-d7119b5b822c.avif'>"
